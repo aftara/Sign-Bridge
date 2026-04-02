@@ -1,0 +1,9 @@
+{
+  "name": "SignBridge+",
+  "description": "Intelligent Accessibility, Communication & Safety Ecosystem for deaf, mute, and visually impaired users.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
